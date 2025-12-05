@@ -1,0 +1,237 @@
+* {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9f9f9;
+}
+
+/* HEADER MENU */
+.header {
+    width: 100%;
+    height: 56px;
+    background-color: white;
+    
+    display: flex;
+    padding: 24px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* MENU ESQUERDO */
+.header .menu-esquerda {
+    background-color: transparent;
+}
+
+.header button {
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.logo {
+    background:transparent;
+    cursor: pointer;
+}
+
+/* MENU CENTRAL BUSCA */
+.search-box {
+    gap: 0;
+    display: flex;
+}
+
+#search-input {
+    border: 1px solid #cccccc;
+    width: 404px;
+    height: 40px;
+    padding: 0 16px;
+    font-size: 16px;
+    place-content: Pesquisar;
+    color: grey;
+    border-right: none;
+    background-color: white;
+}
+
+.search-box button {
+    border: 1px solid #cccccc;
+    background-color: #f8f8f8;
+    width: 57px;
+    height: 40px;
+    cursor: pointer;
+}
+
+/* MENU LATERAL DIREITO USUÁRIO */
+.header .menu-usuario {
+    background-color: transparent;
+    align-items: center;
+}
+
+.user-avatar {
+    border-radius: 100%;
+    height: 34px;
+    width: 34px;
+    background: transparent;
+}
+
+.menu-usuario button {
+    border: none;
+    background: transparent;
+    background-color: transparent;
+    cursor: pointer;
+    padding: 8px;
+}
+
+/* MAIN VIDEO PLAYER */
+
+.main-content iframe{
+    margin: 10px 0 0 30px;
+    width: 925px;
+    height: 537px;
+    margin-bottom: none;
+}
+
+.video-info {
+    margin: 10px 0 0 30px;
+    font-weight: 600;
+}
+
+/* VIDEO INFO */
+
+.channel-info {
+    width: 925px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.channel-name h3 {
+    font-size: 16px;
+    text-align: left;
+}
+
+.channel {
+    margin: 0;
+}
+
+.channel-avatar {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+.channel-name p {
+    margin: 0;
+    font-size: 12px;
+    margin-left: 0;
+    text-align: left;
+}
+
+.channel-avatar img{
+    border-radius: 100%;
+    height: 42px;
+    margin-left: 0;
+}
+
+.channel-info button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.subscribe-btn span {
+    background: transparent;
+    color: aqua;
+}
+
+#subs-btn {
+    background-color: #CC0000;
+    width: 149px;
+    height: 40px;
+    border-radius: 2px;
+    color: white;
+}
+
+#subs-btn:hover {
+    background-color: #a50707;
+}
+
+.action-btn span{
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 4px
+}
+
+#up-btn {
+    display: flex;
+    align-items: center;
+}
+
+#down-btn {
+    display: flex;
+    align-items: center;
+}
+
+#share-btn {
+    display: flex;
+    align-items: center;
+}
+
+#download-btn {
+    display: flex;
+    align-items: center;
+}
+
+.video-description {
+    margin: 15px 0 0 30px;
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    width: 925px;
+    padding: 20px;
+}
+
+.video-description h3 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    background-color: transparent;
+}
+
+.video-description p {
+    font-size: 0.8rem;
+    font-weight: 400;
+    margin-top: 10px;
+    width: 700px;
+    background-color: transparent;
+}
+
+/* SIDERBAR VIDEOS RELACIONADOS */
+
+.sidebar {
+    width: 450px;
+    position: absolute;
+    right: 0;
+    top: 66px;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.sidebar .video-card {
+    margin: 0 0 15px 0 ;
+}
+
+.sidebar .video-card {
+    display: flex;
+}
+
+.sidebar .video-details {
+    margin: 0 0 0 15px;
+}
+.sidebar h4 {
+    font-size: 0.875rem;
+    margin: 5px 0 5px 0;
+}
+
+.sidebar p {
+    font-size: 0.75rem;
+    margin: 5px 0 5px 0;
+}
